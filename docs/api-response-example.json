@@ -1,0 +1,82 @@
+{
+  "query": "Istanbul, Turkiye",
+  "location": {
+    "name": "Istanbul",
+    "country": "Turkiye",
+    "admin1": "Istanbul",
+    "country_code": "TR",
+    "latitude": 41.0082,
+    "longitude": 28.9784,
+    "timezone": "Europe/Istanbul"
+  },
+  "report_profile": {
+    "mode": "standard",
+    "profile_label": "STANDARD REPORT",
+    "enabled_layers": [
+      "geocoding", "weather", "terrain", "air_quality", "seismic",
+      "infrastructure", "official_alerts", "country_context", "correlation"
+    ]
+  },
+  "field_assessment": {
+    "readiness": "CAUTION",
+    "overall_risk": "MODERATE",
+    "confidence": "HIGH",
+    "warnings": [],
+    "blocking_factors": []
+  },
+  "data_quality": {
+    "overall": "HIGH",
+    "core_layers": { "available": 6, "total": 6 },
+    "optional_layers": { "available": 2, "total": 10 }
+  },
+  "coastal_context": {
+    "available": true,
+    "classification": "COASTAL",
+    "confidence": "HIGH",
+    "note": "Multiple signals indicate the target is in or very near a coastal/marine zone."
+  },
+  "summary": "Istanbul resolved as a dense urban location in Turkiye. Available open-data signals indicate mild temperatures, moderate wind, lowland terrain, and model-derived good air quality. Mapped infrastructure coverage appears moderate with strong emergency and mobility features.",
+  "signals": [
+    {
+      "id": "weather",
+      "label": "Modeled Weather",
+      "status": "normal",
+      "severity": "low",
+      "summary": "Current modeled temperature indicates manageable conditions."
+    },
+    {
+      "id": "seismic",
+      "label": "Seismic Activity",
+      "status": "watch",
+      "severity": "moderate",
+      "summary": "Recent cataloged seismic activity detected in the region."
+    },
+    {
+      "id": "official_alerts",
+      "label": "Official Alerts",
+      "status": "normal",
+      "severity": "low",
+      "summary": "Configured official alert feeds returned no nearby active events."
+    }
+  ],
+  "sources_checked": [
+    "Open-Meteo Geocoding API",
+    "Open-Meteo Forecast API",
+    "Open-Meteo Elevation API",
+    "Open-Meteo Air Quality API",
+    "USGS Earthquake Catalog",
+    "OpenStreetMap / Overpass API",
+    "GDACS"
+  ],
+  "limitations": [
+    "Archivist is not an official emergency authority. Follow local official guidance during active incidents.",
+    "CLEAR official alerts means no nearby active event was returned by configured sources — not that all hazards are absent.",
+    "Model-derived weather and air quality are not physical station readings."
+  ],
+  "disclaimer": "This example response is illustrative and sanitized. Real responses include additional per-layer evidence, source metadata, cache state, and quota information depending on the selected profile and account plan.",
+  "generated_at": "2026-05-15T00:00:00Z",
+  "meta": {
+    "version": "v0.7",
+    "response_time_ms": 1240
+  }
+}
